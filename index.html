@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOJI | Music Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+
+        <h1 class="logo">JOJI</h1>
+
+        <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#music">MUSIC</a></li>
+            <li><a href="#tracklist">TRACKLIST</a></li>
+            <li><a href="#tour">TOUR</a></li>
+            <li><a href="#social">SOCIAL</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <p class="japanese">
+                もう前みたいに感じない
+            </p>
+
+            <h1>JOJI</h1>
+
+            <h2>MUSIC FOR THE LOST AND FOUND</h2>
+
+            <button onclick="showMessage()">
+                READ MORE
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="jojiprofile.png" alt="Joji">
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+
+        <h2>ABOUT JOJI</h2>
+
+        <p>
+            Joji is a Japanese-Australian singer, songwriter, producer,
+            and former internet personality. His music combines R&B,
+            lo-fi, alternative pop, and emotional storytelling.
+            Some of his most successful songs include Sanctuary,
+            Slow Dancing in the Dark, Run, and Glimpse of Us.
+        </p>
+
+    </section>
+
+    <!-- SOCIAL -->
+    <section id="social">
+
+        <h2>FOLLOW JOJI</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://www.facebook.com/jojikansai"
+                   target="_blank">
+                    Facebook
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.instagram.com/sushitrash"
+                   target="_blank">
+                    Instagram
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.youtube.com/@joji"
+                   target="_blank">
+                    YouTube
+                </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- FEATURED SONGS -->
+    <section id="music">
+
+        <h2>FEATURED SONGS</h2>
+
+        <button onclick="playSong()">
+            PLAY FIRST SONG
+        </button>
+
+        <br><br>
+
+        <h3>Sanctuary</h3>
+        <audio controls id="song">
+            <source src="sanctuary.mp3" type="audio/mpeg">
+        </audio>
+
+        <br><br>
+
+        <h3>Glimpse of Us</h3>
+        <audio controls>
+            <source src="glimpseofus.mp3" type="audio/mpeg">
+        </audio>
+
+        <br><br>
+
+        <h3>Slow Dancing in the Dark</h3>
+        <audio controls>
+            <source src="slowdancing.mp3" type="audio/mpeg">
+        </audio>
+
+        <br><br>
+
+        <h3>Run</h3>
+        <audio controls>
+            <source src="run.mp3" type="audio/mpeg">
+        </audio>
+
+        <br><br>
+
+        <h3>Gimme Love</h3>
+        <audio controls>
+            <source src="gimmelove.mp3" type="audio/mpeg">
+        </audio>
+
+    </section>
+
+    <!-- MUSIC VIDEOS -->
+    <section>
+
+    <h2>MUSIC VIDEOS</h2>
+
+    <div class="video-row">
+
+        <video controls>
+            <source src="sanctuary.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="yourman.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="pastwontleave.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="slowdance.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="dieforyou.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+</section>
+
+    <!-- TRACKLIST -->
+    <section id="tracklist">
+
+        <h2>TRACKLIST</h2>
+
+        <p id="songCount"></p>
+
+        <ol>
+            <li><a href="https://youtu.be/K3Qzzggn--s?list=RDK3Qzzggn--s" target="_blank">Slow Dancing in the Dark</a></li>
+            <li><a href="https://youtu.be/YWN81V7ojOE?list=RDYWN81V7ojOE" target="_blank">Sanctuary</a></li>
+            <li><a href="https://youtu.be/NgsWGfUlwJI?list=RDNgsWGfUlwJI" target="_blank">Glimpse of Us</a></li>
+            <li><a href="https://youtu.be/K09_5IsgGe8?list=RDK09_5IsgGe8" target="_blank">Run</a></li>
+            <li><a href="https://youtu.be/ujriV3vkC9w?list=RDujriV3vkC9w" target="_blank">Afterthought</a></li>
+            <li><a href="https://youtu.be/MIBXxfaSlcE?list=RDMIBXxfaSlcE" target="_blank">Yeah Right</a></li>
+            <li><a href="https://youtu.be/jPan651rVMs?list=RDjPan651rVMs" target="_blank">Gimme Love</a></li>
+            <li><a href="https://youtu.be/R2zXxQHBpd8?list=RDR2zXxQHBpd8" target="_blank">Will He</a></li>
+            <li><a href="https://youtu.be/kIEWJ1ljEro?list=RDkIEWJ1ljEro" target="_blank">Die For You</a></li>
+            <li><a href="https://youtu.be/CCCitjtDAwE?list=RDCCCitjtDAwE" target="_blank">Ew</a></li>
+            <li><a href="https://youtu.be/ulMHhPHYCi0?list=RDulMHhPHYCi0" target="_blank">Attention</a></li>
+            <li><a href="https://youtu.be/Bv-1BnoB75k?list=RDBv-1BnoB75k" target="_blank">Like You Do</a></li>
+            <li><a href="https://youtu.be/PEBS2jbZce4?list=RDPEBS2jbZce4" target="_blank">Test Drive</a></li>
+            <li><a href="https://youtu.be/z9gVoelEjws?list=RDz9gVoelEjws" target="_blank">Wanted U</a></li>
+            <li><a href="https://youtu.be/jU4iRt4ouEk?list=RDjU4iRt4ouEk" target="_blank">Worldstar Money</a></li>
+            <li><a href="https://youtu.be/zbxAB7rTpDc?list=RDzbxAB7rTpDc" target="_blank">Can't Get Over You</a></li>
+            <li><a href="https://youtu.be/HLetFEpgPgY?list=RDHLetFEpgPgY" target="_blank">777</a></li>
+            <li><a href="https://youtu.be/4N4P-Y0DyXs?list=RD4N4P-Y0DyXs" target="_blank">Normal People</a></li>
+            <li><a href="https://youtu.be/Vu0nRz_bQ0Y?list=RDVu0nRz_bQ0Y" target="_blank">Modus</a></li>
+            <li><a href="https://youtu.be/llFdrwnBwLE?list=RDllFdrwnBwLE" target="_blank">YUKON (INTERLUDE)</a></li>
+        </ol>
+
+    </section>
+
+    <!-- DISCOGRAPHY -->
+    <section class="albums">
+
+        <h2>DISCOGRAPHY</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="nectar.jpg" alt="Nectar">
+                <p>Nectar</p>
+            </div>
+
+            <div class="card">
+                <img src="ballads1.png" alt="Ballads 1">
+                <p>Ballads 1</p>
+            </div>
+
+            <div class="card">
+                <img src="smithereens.jpg" alt="Smithereens">
+                <p>Smithereens</p>
+            </div>
+
+            <div class="card">
+                <img src="intongues.png" alt="In Tongues">
+                <p>In Tongues</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TOUR -->
+    <section id="tour">
+
+        <h2>JOJI WORLD TOUR</h2>
+
+        <ul>
+            <li>Tokyo, Japan - July 15, 2026</li>
+            <li>Seoul, South Korea - July 20, 2026</li>
+            <li>Manila, Philippines - August 2, 2026</li>
+            <li>Singapore - August 10, 2026</li>
+            <li>Sydney, Australia - August 25, 2026</li>
+            <li>Los Angeles, USA - September 12, 2026</li>
+        </ul>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2>CONTACT</h2>
+
+        <form action="contact.php" method="POST">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required>
+
+            <input
+                type="text"
+                name="message"
+                placeholder="Message"
+                required>
+
+            <input
+                type="submit"
+                value="Send"
+                onclick="contactMessage()">
+
+        </form>
+
+    </section>
+
+    <!-- MAP -->
+    <section>
+
+        <h2>LOCATION</h2>
+
+        <iframe
+            src="https://maps.google.com/maps?q=tokyo&t=&z=10&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="300">
+        </iframe>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>     

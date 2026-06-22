@@ -1,0 +1,322 @@
+body{
+    margin:0;
+    padding:0;
+    background:#000;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#0d0000;
+    border-bottom:2px solid darkred;
+}
+
+.logo{
+    color:red;
+    font-size:35px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:red;
+}
+
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    min-height:600px;
+    padding:50px;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.japanese{
+    color:#cccccc;
+    letter-spacing:3px;
+}
+
+.hero h1{
+    font-size:120px;
+    color:red;
+    margin:0;
+}
+
+.hero h2{
+    color:#bbbbbb;
+}
+
+.hero button{
+    padding:15px 30px;
+    background:black;
+    color:red;
+    border:2px solid red;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+.hero button:hover{
+    background:red;
+    color:black;
+}
+
+.hero-image img{
+    width:400px;
+    height:auto;
+    border-radius:10px;
+    box-shadow:0 0 20px darkred;
+}
+
+
+section{
+    padding:50px;
+}
+
+section h2{
+    color:red;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+
+.about p{
+    text-align:center;
+    width:70%;
+    margin:auto;
+    line-height:30px;
+}
+
+
+#social{
+    text-align:center;
+}
+
+#social ul{
+    list-style:none;
+    padding:0;
+}
+
+#social li{
+    margin:15px 0;
+}
+
+#social a{
+    color:red;
+    font-size:20px;
+    text-decoration:none;
+}
+
+#social a:hover{
+    color:white;
+}
+
+
+#music{
+    text-align:center;
+}
+
+audio{
+    width:400px;
+}
+
+
+video{
+    border:2px solid darkred;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+
+#tracklist ol{
+    width:400px;
+    margin:auto;
+    text-align:left;
+    font-size:20px;
+    line-height:40px;
+}
+
+#tracklist li{
+    border-bottom:1px solid darkred;
+    padding:5px;
+}
+
+#tracklist li:hover{
+    color:red;
+}
+
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#111;
+    border:1px solid darkred;
+    padding:15px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card p{
+    color:red;
+    font-size:18px;
+}
+
+
+#tour ul{
+    width:500px;
+    margin:auto;
+    font-size:20px;
+    line-height:40px;
+    list-style:none;
+    padding:0;
+}
+
+#tour li{
+    border-bottom:1px solid darkred;
+    padding:8px;
+}
+
+
+form{
+    display:flex;
+    flex-direction:column;
+    width:400px;
+    margin:auto;
+}
+
+input{
+    padding:15px;
+    margin:10px 0;
+    background:#111;
+    color:white;
+    border:1px solid darkred;
+}
+
+input[type="submit"]{
+    background:red;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+input[type="submit"]:hover{
+    background:white;
+}
+
+
+iframe{
+    width:100%;
+    border:0;
+    border-radius:10px;
+}
+
+
+@media(max-width:900px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text{
+        width:100%;
+    }
+
+    .hero h1{
+        font-size:80px;
+    }
+
+    .hero-image img{
+        width:300px;
+        margin-top:30px;
+    }
+
+    .grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+        padding:0;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    form{
+        width:100%;
+    }
+
+    audio{
+        width:100%;
+    }
+
+    video{
+        width:100%;
+        height:auto;
+    }
+}
+
+.video-row{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    padding:20px;
+    scroll-snap-type:x mandatory;
+}
+
+.video-row video{
+    width:300px;
+    height:200px;
+    flex:0 0 auto;
+    border:2px solid darkred;
+    border-radius:10px;
+    scroll-snap-align:start;
+}
+
+#tracklist a{
+    color:white;
+    text-decoration:none;
+}
+
+#tracklist a:hover{
+    color:red;
+}
